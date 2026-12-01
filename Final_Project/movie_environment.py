@@ -85,7 +85,7 @@ class MovieRecommendationEnv(gym.Env):
         self.steps+=1
 
         #end after the recommendation session
-        terminated = self.steps>=self.max_steps or len(self.get_valid_actions()==0)
+        terminated = self.steps>=self.max_steps or len(self.get_valid_actions())==0
         #we will not use truncating
         truncated = False
         info = {
